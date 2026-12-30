@@ -1,0 +1,112 @@
+{
+  "currentCount": 15,
+  "timestamp": "2026-12-30T11:10:28.188Z",
+  "data": {
+    "currentCount": 15,
+    "timestamp": "2026-12-30T11:10:28.188Z",
+    "brand": {
+      "brand_name": "",
+      "brand_tagline": "",
+      "brand_logo": ""
+    },
+    "main_categories": [],
+    "categories": [
+      {
+        "id": 1,
+        "category_name": "Home",
+        "category_image": "",
+        "link": ""
+      }
+    ],
+    "hero": [],
+    "instagram": [],
+    "news": [],
+    "story": [],
+    "topics": [],
+    "extra_images": [],
+    "footer": {
+      "footer_company": "",
+      "footer_address": "",
+      "footer_phone": "",
+      "footer_email": "",
+      "footer_hours": "",
+      "footer_copyright": "",
+      "footer_tagline": "",
+      "company_links": [],
+      "policy_links": [],
+      "social_links": {
+        "facebook": "",
+        "instagram": "",
+        "youtube": "",
+        "whatsapp": "",
+        "twitter": ""
+      }
+    },
+    "subpages": [
+      {
+        "id": 1798628996013001,
+        "name": "afsdgf",
+        "category": "Home",
+        "main_category": "",
+        "price": "sdc",
+        "discount_price": "xzc",
+        "description": "xzc",
+        "photos": [
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file1.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file2.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file3.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file4.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file5.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file6.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file7.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file8.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file9.webp"
+        ],
+        "options": [],
+        "is_category_cover": false,
+        "is_showcase": false,
+        "is_new_arrival": false,
+        "is_mix": false,
+        "is_enabled": true
+      },
+      {
+        "id": 1798629013206002,
+        "name": "sadsvf",
+        "category": "Home",
+        "main_category": "",
+        "price": "223",
+        "discount_price": "23",
+        "description": "sxcd",
+        "photos": [
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file10.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file11.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file12.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file13.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file14.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file15.webp"
+        ],
+        "options": [],
+        "is_category_cover": false,
+        "is_showcase": false,
+        "is_new_arrival": false,
+        "is_mix": false,
+        "is_enabled": true
+      }
+    ],
+    "showcase": [],
+    "NewArrival": [],
+    "Mix": []
+  },
+  "filename": "2026-12-30-111028-configuration.json",
+  "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
+  "userName": "nitikesh",
+  "organizationName": "Bandhan",
+  "organizationSlug": "bandhan",
+  "workspaceType": "organization",
+  "github": {
+    "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
+    "branch": "main",
+    "publishedAt": "2026-12-30T11:10:32.215Z",
+    "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
+  }
+}

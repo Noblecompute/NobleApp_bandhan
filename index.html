@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ivory">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Loading...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- Ambient Royal Silk & Sunset-Scroll Atmosphere -->
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="sunset-sky"></div>
+    <div class="sunset-orb sunset-orb--sun"></div>
+    <div class="sunset-orb sunset-orb--rose"></div>
+    <div class="sunset-orb sunset-orb--gold"></div>
+    <div class="silk-weave"></div>
+    <div class="ambient-jali"></div>
+    <canvas id="gold-dust-canvas"></canvas>
+  </div>
+
+  <!-- Top Maroon Announcement Ticker (strictly from data.news) -->
+  <div id="news-bar" class="news-bar" hidden></div>
+
+  <!-- Luxury Editorial Header (main_categories left, brand center, search/actions right) -->
+  <header id="site-header" class="site-header" hidden></header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" hidden aria-hidden="true"></div>
+
+  <!-- Dynamic Main Content Container -->
+  <main id="app-main" class="app-main" role="main">
+    <!-- Loading Crest -->
+    <div id="loader-state" class="loader-state" aria-live="polite">
+      <div class="loader-crest" aria-hidden="true">
+        <span class="loader-ring"></span>
+        <span class="loader-diamond"></span>
+      </div>
+    </div>
+
+    <!-- Error Notice (only shown if configuration.json cannot be loaded) -->
+    <section id="error-state" class="error-state" hidden aria-live="assertive"></section>
+
+    <!-- Main Page View: Hero -> Categories Arch Strip -> Main Category Horizontal Product Carousels -->
+    <div id="home-view" class="home-view" hidden>
+      <section id="hero-section" class="hero-section" hidden></section>
+      <section id="categories-section" class="categories-section section-shell-wide" hidden></section>
+      <div id="main-categories-section" class="main-categories-stack" hidden></div>
+      <section id="story-section" class="story-section section-shell" hidden></section>
+      <section id="new-arrival-section" class="catalog-section section-shell-wide" hidden></section>
+      <section id="showcase-section" class="catalog-section section-shell-wide" hidden></section>
+      <section id="topics-section" class="topics-section section-shell" hidden></section>
+      <section id="mix-section" class="catalog-section section-shell-wide" hidden></section>
+      <section id="extra-images-section" class="extra-images-section section-shell" hidden></section>
+      <section id="instagram-section" class="instagram-section section-shell" hidden></section>
+    </div>
+
+    <!-- Selected Main Category / Search Results View -->
+    <section id="collection-view" class="collection-view section-shell" hidden></section>
+
+    <!-- Product Detail / Static Subpage View -->
+    <article id="subpage-view" class="subpage-view section-shell" hidden></article>
+  </main>
+
+  <!-- Rich Deep Maroon Footer (strictly from data.footer + main_categories links) -->
+  <footer id="site-footer" class="site-footer" hidden></footer>
+
+  <!-- Full-Screen Lightbox / Story Viewer -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Media preview"></div>
+
+  <!-- Copy-Code / Status Toast -->
+  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
