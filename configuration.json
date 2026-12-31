@@ -1,9 +1,9 @@
 {
   "currentCount": 421,
-  "timestamp": "2026-12-31T17:51:24.983Z",
+  "timestamp": "2026-12-31T17:53:24.120Z",
   "data": {
     "currentCount": 421,
-    "timestamp": "2026-12-31T17:51:24.983Z",
+    "timestamp": "2026-12-31T17:53:24.120Z",
     "brand": {
       "brand_name": "",
       "brand_tagline": "",
@@ -14,7 +14,7 @@
         "id": 1798711011512001,
         "name": "The Royal Wedding",
         "type": "category",
-        "direct_product": true,
+        "direct_product": false,
         "categories": [
           "Haldi",
           "Mehendi",
@@ -1672,7 +1672,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-175124-configuration.json",
+  "filename": "2026-12-31-175324-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1681,7 +1681,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T17:51:26.703Z",
+    "publishedAt": "2026-12-31T17:53:25.469Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
