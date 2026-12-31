@@ -1,13 +1,13 @@
 {
-  "currentCount": 372,
-  "timestamp": "2026-12-30T13:46:33.106Z",
+  "currentCount": 373,
+  "timestamp": "2026-12-31T07:16:30.459Z",
   "data": {
-    "currentCount": 372,
-    "timestamp": "2026-12-30T13:46:33.106Z",
+    "currentCount": 373,
+    "timestamp": "2026-12-31T07:16:30.459Z",
     "brand": {
       "brand_name": "Bandhan",
       "brand_tagline": "",
-      "brand_logo": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file1.webp"
+      "brand_logo": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file373.webp"
     },
     "main_categories": [
       {
@@ -1481,7 +1481,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-30-134633-configuration.json",
+  "filename": "2026-12-31-071630-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1490,7 +1490,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-30T13:46:36.157Z",
+    "publishedAt": "2026-12-31T07:16:32.713Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
