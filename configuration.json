@@ -1,9 +1,9 @@
 {
-  "currentCount": 373,
-  "timestamp": "2026-12-31T10:02:50.708Z",
+  "currentCount": 399,
+  "timestamp": "2026-12-31T11:11:53.573Z",
   "data": {
-    "currentCount": 373,
-    "timestamp": "2026-12-31T10:02:50.708Z",
+    "currentCount": 399,
+    "timestamp": "2026-12-31T11:11:53.573Z",
     "brand": {
       "brand_name": "Bandhan",
       "brand_tagline": "",
@@ -68,8 +68,9 @@
       {
         "id": 4,
         "category_name": "Kurta",
-        "category_image": "",
-        "link": ""
+        "category_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file374.webp",
+        "link": "",
+        "cover_product_id": 1798711461083002
       },
       {
         "id": 5,
@@ -1451,13 +1452,124 @@
         "is_new_arrival": false,
         "is_mix": false,
         "is_enabled": true
+      },
+      {
+        "id": 1798711461083002,
+        "name": "Maroon Elegance Kurta Pajama",
+        "category": "Kurta",
+        "main_category": "",
+        "price": "4,499",
+        "discount_price": "",
+        "description": "Exude traditional charm with this Maroon Elegance Kurta Pajama. The ensemble, made of comfortable and rich viscose, is a perfect blend of trend and tradition. Whether it's a festive gathering or a wedding celebration, your style game will be on point.",
+        "photos": [
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file374.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file375.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file376.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file377.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file378.webp"
+        ],
+        "options": [],
+        "is_category_cover": true,
+        "is_showcase": false,
+        "is_new_arrival": false,
+        "is_mix": false,
+        "is_enabled": true
+      },
+      {
+        "id": 1798714630234003,
+        "name": "White Elegance Kurta Churidar",
+        "category": "Kurta",
+        "main_category": "",
+        "price": "5,499",
+        "discount_price": "",
+        "description": "Presenting the 'White Elegance Kurta Churidar,' a symbol of sophistication, crafted from superior quality rayon, guaranteeing both comfort and durability. This ensemble comprises a kurta and churidar that effortlessly blend traditional aesthetics with contemporary style. Perfect for festive and special occasions, it adds an unparalleled charm to your traditional attire.",
+        "photos": [
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file379.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file380.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file381.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file382.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file383.webp"
+        ],
+        "options": [],
+        "is_category_cover": false,
+        "is_showcase": false,
+        "is_new_arrival": false,
+        "is_mix": false,
+        "is_enabled": true
+      },
+      {
+        "id": 1798714966086004,
+        "name": "Serene Pink Kurta Pajama",
+        "category": "Kurta",
+        "main_category": "",
+        "price": "2,624",
+        "discount_price": "",
+        "description": "Elevate festive celebrations with this serene pink kurta pajama, a perfect blend of traditional charm and modern elegance. Crafted in fine viscose, it promises comfort for long festivities.",
+        "photos": [
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file384.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file385.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file386.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file387.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file388.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file389.webp"
+        ],
+        "options": [],
+        "is_category_cover": false,
+        "is_showcase": false,
+        "is_new_arrival": false,
+        "is_mix": false,
+        "is_enabled": true
+      },
+      {
+        "id": 1798715196509005,
+        "name": "Dark Blue Enchanting Kurta Pajama",
+        "category": "Kurta",
+        "main_category": "",
+        "price": "9,499",
+        "discount_price": "",
+        "description": "Experience the captivating allure of this dark blue kurta pajama. Crafted from superior quality viscose fabric, it's designed for those seeking elegance and comfort in their traditional wear. Whether you're attending a wedding or a cultural event, this kurta pajama gives you a distinctive and appealing look.",
+        "photos": [
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file390.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file391.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file392.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file393.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file394.webp"
+        ],
+        "options": [],
+        "is_category_cover": false,
+        "is_showcase": false,
+        "is_new_arrival": false,
+        "is_mix": false,
+        "is_enabled": true
+      },
+      {
+        "id": 1798715308189006,
+        "name": "Aqua Green Blended Viscose Kurta Pajama with Basic Design",
+        "category": "Kurta",
+        "main_category": "",
+        "price": "2,624",
+        "discount_price": "",
+        "description": "The aqua green kurta pajama features a subtle all-over paisley print, creating a visually appealing silhouette suitable for various occasions. Made from blended viscose, this men's kurta is designed for comfort and style, making it an ideal choice for festive wear or traditional celebrations. The high collar and buttoned placket add a refined touch to the overall look, while the lightweight fabric drapes elegantly, ensuring ease of movement. Pair it with the included pajama for a complete outfit that exudes charm and reflects modern Indian ethnic fashion. This versatile kurta pajama is perfect for weddings, family gatherings, or any festive event, allowing you to showcase your cultural heritage with pride.",
+        "photos": [
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file395.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file396.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file397.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file398.webp",
+          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file399.webp"
+        ],
+        "options": [],
+        "is_category_cover": false,
+        "is_showcase": false,
+        "is_new_arrival": false,
+        "is_mix": false,
+        "is_enabled": true
       }
     ],
     "showcase": [],
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-100250-configuration.json",
+  "filename": "2026-12-31-111153-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1466,7 +1578,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T10:02:53.055Z",
+    "publishedAt": "2026-12-31T11:12:00.465Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
