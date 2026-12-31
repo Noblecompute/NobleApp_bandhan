@@ -1549,9 +1549,30 @@
   }
 
   /* ==========================================================================
-     Main Page: Horizontal Product Carousels per main_category
-     (Always uses main_category.name!)
+     Main Page: Horizontal Carousels per main_category
+     - direct_product === true  -> direct product carousel
+     - direct_product !== true  -> linked category arch carousel
+       (falls back to direct products if no categories are linked)
      ========================================================================== */
+
+  function getMainCategoryLinkedCategories(mc) {
+    if (!mc || !Array.isArray(mc.categories)) return [];
+    const seen = new Set();
+    return mc.categories
+      .map(cleanStr)
+      .filter((name) => {
+        const key = name.toLowerCase();
+        if (!key || seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+  }
+
+  function shouldShowDirectProducts(mc) {
+    if (!mc || typeof mc !== 'object') return false;
+    if (mc.direct_product === true) return true;
+    return getMainCategoryLinkedCategories(mc).length === 0;
+  }
 
   function renderHomeMainCategoryRows() {
     if (!state.mainCategories.length) {
@@ -1566,17 +1587,43 @@
     state.mainCategories.forEach((mc, idx) => {
       const mcName = cleanStr(mc.name);
       const mcSlug = getMainCategorySlug(mc, idx);
-      const products = getProductsForMainCategory(mc);
-      if (!products.length) return;
+      const showDirect = shouldShowDirectProducts(mc);
+      const linkedCatNames = getMainCategoryLinkedCategories(mc);
 
-      const { items: lbItems, map: lbMap } = buildProductLightboxItems(products);
-      const cards = products.map((prod, i) => {
-        const lbIdx = lbMap.get(i);
-        return createProductCard(prod, {
-          inRail: true,
-          onQuickZoom: lbIdx !== undefined ? () => openLightbox(lbItems, lbIdx, false) : undefined,
+      let contentEl = null;
+      let viewAllText = '';
+
+      if (showDirect) {
+        const products = getProductsForMainCategory(mc);
+        if (!products.length) return;
+
+        const { items: lbItems, map: lbMap } = buildProductLightboxItems(products);
+        const cards = products.map((prod, i) => {
+          const lbIdx = lbMap.get(i);
+          return createProductCard(prod, {
+            inRail: true,
+            onQuickZoom: lbIdx !== undefined ? () => openLightbox(lbItems, lbIdx, false) : undefined,
+          });
         });
-      });
+
+        viewAllText = products.length > 4 ? `View All ${products.length}` : '';
+        contentEl = createHorizontalCarousel('product-track', cards, mcName);
+      } else {
+        if (!linkedCatNames.length) return;
+
+        const cards = linkedCatNames.map((catName) => {
+          const catObj = findCategoryObjByName(catName);
+          return createArchCard({
+            label: catName,
+            imageSrc: resolveCategoryCover(catObj),
+            href: `#/main/${mcSlug}/${slugify(catName)}`,
+          });
+        });
+
+        viewAllText = linkedCatNames.length > 4 ? `View All ${linkedCatNames.length}` : '';
+        const trackClass = cards.length <= 3 ? 'arch-track arch-track--centered' : 'arch-track';
+        contentEl = createHorizontalCarousel(trackClass, cards, `${mcName} categories`);
+      }
 
       const bandTone = renderedBand % 2 === 0 ? 'mc-band--champagne' : 'mc-band--silk';
       const useFiveLotus = renderedBand % 2 === 1;
@@ -1586,10 +1633,10 @@
         el('div', { class: 'section-shell-wide' }, [
           makeOrnamentHead(mcName, {
             href: `#/main/${mcSlug}`,
-            viewAllText: products.length > 4 ? `View All ${products.length}` : '',
+            viewAllText,
             fiveLotus: useFiveLotus,
           }),
-          createHorizontalCarousel('product-track', cards, mcName),
+          contentEl,
         ]),
       ]);
 
@@ -1631,19 +1678,19 @@
 
   function renderMainCategoryView(mc, selectedCatSlug = '') {
     const mcName = cleanStr(mc.name);
-    const mcType = cleanStr(mc.type).toLowerCase();
     const mcSlug = getMainCategorySlug(mc);
-    const linkedCatNames = Array.isArray(mc.categories) ? mc.categories.map(cleanStr).filter(Boolean) : [];
+    const linkedCatNames = getMainCategoryLinkedCategories(mc);
+    const showDirect = shouldShowDirectProducts(mc);
     const mcCover = findExtraImage('main_category', mc.id, state.isMobile);
 
     state.activeMainCatId = cleanStr(mc.id);
     state.activeCategorySlug = '';
-    state.lastCollectionHash = selectedCatSlug ? `#/main/${mcSlug}/${selectedCatSlug}` : `#/main/${mcSlug}`;
 
     let activeCatName = '';
-    if (mcType === 'category' && linkedCatNames.length > 1 && selectedCatSlug) {
+    if (!showDirect && linkedCatNames.length > 0 && selectedCatSlug) {
       activeCatName = linkedCatNames.find((cn) => slugify(cn) === slugify(selectedCatSlug)) || '';
     }
+    state.lastCollectionHash = activeCatName ? `#/main/${mcSlug}/${slugify(activeCatName)}` : `#/main/${mcSlug}`;
 
     dom.collectionView.innerHTML = '';
     dom.collectionView.appendChild(
@@ -1655,40 +1702,78 @@
       ])
     );
 
-    const allMcProducts = getProductsForMainCategory(mc);
+    if (showDirect) {
+      const products = getProductsForMainCategory(mc);
+      dom.collectionView.appendChild(
+        makeOrnamentHead(mcName, {
+          tag: 'h1',
+          subtitle: `${pad2(products.length)} ${products.length === 1 ? 'Selection' : 'Selections'}`,
+        })
+      );
+
+      if (mcCover) {
+        const bImg = el('img', { alt: mcName, class: 'collection-cover-img' });
+        const banner = el('div', { class: 'collection-cover-banner reveal' }, [bImg]);
+        applyMediaSource(bImg, mcCover, { brokenTarget: banner });
+        dom.collectionView.appendChild(banner);
+      }
+
+      renderProductGridBlock(dom.collectionView, products, mcName);
+      return;
+    }
+
+    if (activeCatName) {
+      const catProducts = getProductsForCategory(activeCatName);
+      dom.collectionView.appendChild(
+        makeOrnamentHead(activeCatName, {
+          tag: 'h1',
+          subtitle: catProducts.length ? `${pad2(catProducts.length)} ${catProducts.length === 1 ? 'Selection' : 'Selections'}` : 'Coming Soon',
+        })
+      );
+
+      if (linkedCatNames.length > 1) {
+        const cards = linkedCatNames.map((catName) => {
+          const catObj = findCategoryObjByName(catName);
+          const isActive = activeCatName.toLowerCase() === catName.toLowerCase();
+          return createArchCard({
+            label: catName,
+            imageSrc: resolveCategoryCover(catObj),
+            href: isActive ? `#/main/${mcSlug}` : `#/main/${mcSlug}/${slugify(catName)}`,
+            isActive,
+          });
+        });
+        const trackClass = cards.length <= 3 ? 'arch-track arch-track--compact arch-track--centered' : 'arch-track arch-track--compact';
+        dom.collectionView.appendChild(el('div', { class: 'collection-subcats reveal' }, [createHorizontalCarousel(trackClass, cards, `${mcName} categories`)]));
+      }
+
+      renderProductGridBlock(dom.collectionView, catProducts, activeCatName);
+      return;
+    }
+
     dom.collectionView.appendChild(
       makeOrnamentHead(mcName, {
         tag: 'h1',
-        subtitle: `${pad2(allMcProducts.length)} ${allMcProducts.length === 1 ? 'Selection' : 'Selections'}`,
+        subtitle: `${pad2(linkedCatNames.length)} ${linkedCatNames.length === 1 ? 'Category' : 'Categories'}`,
       })
     );
 
-    // Show subtle editorial cover banner if main_category has a dedicated extra_images cover
-    if (mcCover && !activeCatName) {
+    if (mcCover) {
       const bImg = el('img', { alt: mcName, class: 'collection-cover-img' });
       const banner = el('div', { class: 'collection-cover-banner reveal' }, [bImg]);
       applyMediaSource(bImg, mcCover, { brokenTarget: banner });
       dom.collectionView.appendChild(banner);
     }
 
-    // Multiple child categories: show arched category cards (extra_images priority!)
-    if (mcType === 'category' && linkedCatNames.length > 1) {
-      const cards = linkedCatNames.map((catName) => {
-        const catObj = findCategoryObjByName(catName);
-        const catCover = resolveCategoryCover(catObj);
-        const isActive = activeCatName.toLowerCase() === catName.toLowerCase();
-        return createArchCard({
-          label: catName,
-          imageSrc: catCover,
-          href: isActive ? `#/main/${mcSlug}` : `#/main/${mcSlug}/${slugify(catName)}`,
-          isActive,
-        });
+    const cards = linkedCatNames.map((catName) => {
+      const catObj = findCategoryObjByName(catName);
+      return createArchCard({
+        label: catName,
+        imageSrc: resolveCategoryCover(catObj),
+        href: `#/main/${mcSlug}/${slugify(catName)}`,
       });
-      dom.collectionView.appendChild(el('div', { class: 'collection-subcats reveal' }, [createHorizontalCarousel('arch-track arch-track--compact', cards, `${mcName} categories`)]));
-    }
-
-    const productsToShow = activeCatName ? getProductsForCategory(activeCatName) : allMcProducts;
-    renderProductGridBlock(dom.collectionView, productsToShow, activeCatName || mcName);
+    });
+    const trackClass = cards.length <= 3 ? 'arch-track arch-track--centered' : 'arch-track';
+    dom.collectionView.appendChild(el('div', { class: 'collection-subcats reveal' }, [createHorizontalCarousel(trackClass, cards, `${mcName} categories`)]));
   }
 
   function renderCategoryView(cat) {
