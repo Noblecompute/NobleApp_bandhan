@@ -1,9 +1,9 @@
 {
-  "currentCount": 409,
-  "timestamp": "2026-12-31T13:39:10.709Z",
+  "currentCount": 417,
+  "timestamp": "2026-12-31T15:02:44.562Z",
   "data": {
-    "currentCount": 409,
-    "timestamp": "2026-12-31T13:39:10.709Z",
+    "currentCount": 417,
+    "timestamp": "2026-12-31T15:02:44.562Z",
     "brand": {
       "brand_name": "",
       "brand_tagline": "",
@@ -201,6 +201,38 @@
         "image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file371.webp",
         "desktop_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file371.webp",
         "mobile_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file372.webp"
+      },
+      {
+        "id": 1798729298315001,
+        "target_type": "category",
+        "target_id": 1798716182196009,
+        "image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file410.webp",
+        "desktop_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file410.webp",
+        "mobile_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file411.webp"
+      },
+      {
+        "id": 1798729321123002,
+        "target_type": "category",
+        "target_id": 1798716303135010,
+        "image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file412.webp",
+        "desktop_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file412.webp",
+        "mobile_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file413.webp"
+      },
+      {
+        "id": 1798729337913003,
+        "target_type": "category",
+        "target_id": 1798716308133011,
+        "image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file414.webp",
+        "desktop_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file414.webp",
+        "mobile_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file415.webp"
+      },
+      {
+        "id": 1798729350187004,
+        "target_type": "category",
+        "target_id": 1798716313799012,
+        "image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file416.webp",
+        "desktop_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file416.webp",
+        "mobile_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file417.webp"
       }
     ],
     "footer": {
@@ -1640,7 +1672,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-133910-configuration.json",
+  "filename": "2026-12-31-150244-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1649,7 +1681,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T13:39:12.165Z",
+    "publishedAt": "2026-12-31T15:02:48.337Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
