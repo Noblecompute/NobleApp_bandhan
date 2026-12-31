@@ -1,9 +1,9 @@
 {
   "currentCount": 409,
-  "timestamp": "2026-12-31T11:21:15.542Z",
+  "timestamp": "2026-12-31T11:25:48.425Z",
   "data": {
     "currentCount": 409,
-    "timestamp": "2026-12-31T11:21:15.542Z",
+    "timestamp": "2026-12-31T11:25:48.425Z",
     "brand": {
       "brand_name": "Bandhan",
       "brand_tagline": "",
@@ -38,7 +38,7 @@
       },
       {
         "id": 1798634582059001,
-        "name": "dfvbgcv",
+        "name": "Bestseller",
         "type": "category",
         "categories": [
           "Indo-Western",
@@ -85,6 +85,30 @@
         "category_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file296.webp",
         "link": "",
         "cover_product_id": 1798462575053043
+      },
+      {
+        "id": 1798716182196009,
+        "category_name": "Haldi",
+        "category_image": "",
+        "link": ""
+      },
+      {
+        "id": 1798716303135010,
+        "category_name": "Mehendi",
+        "category_image": "",
+        "link": ""
+      },
+      {
+        "id": 1798716308133011,
+        "category_name": "Sangeet",
+        "category_image": "",
+        "link": ""
+      },
+      {
+        "id": 1798716313799012,
+        "category_name": "Reception",
+        "category_image": "",
+        "link": ""
       }
     ],
     "hero": [
@@ -1613,7 +1637,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-112115-configuration.json",
+  "filename": "2026-12-31-112548-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1622,7 +1646,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T11:21:17.328Z",
+    "publishedAt": "2026-12-31T11:25:50.198Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
