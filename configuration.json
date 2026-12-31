@@ -1,9 +1,9 @@
 {
   "currentCount": 409,
-  "timestamp": "2026-12-31T13:24:56.799Z",
+  "timestamp": "2026-12-31T13:36:59.941Z",
   "data": {
     "currentCount": 409,
-    "timestamp": "2026-12-31T13:24:56.799Z",
+    "timestamp": "2026-12-31T13:36:59.941Z",
     "brand": {
       "brand_name": "",
       "brand_tagline": "",
@@ -14,7 +14,7 @@
         "id": 1798711011512001,
         "name": "The Royal Wedding",
         "type": "category",
-        "direct_product": true,
+        "direct_product": false,
         "categories": [
           "Indo-Western",
           "Jodhpuri",
@@ -34,7 +34,7 @@
         "id": 1798633319371006,
         "name": "Only For You",
         "type": "category",
-        "direct_product": false,
+        "direct_product": true,
         "categories": [
           "Home"
         ]
@@ -43,7 +43,7 @@
         "id": 1798634582059001,
         "name": "Bestseller",
         "type": "category",
-        "direct_product": false,
+        "direct_product": true,
         "categories": [
           "Indo-Western",
           "Jodhpuri"
@@ -1641,7 +1641,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-132456-configuration.json",
+  "filename": "2026-12-31-133659-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1650,7 +1650,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T13:24:58.657Z",
+    "publishedAt": "2026-12-31T13:37:01.651Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
