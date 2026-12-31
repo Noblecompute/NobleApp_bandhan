@@ -1,9 +1,9 @@
 {
   "currentCount": 373,
-  "timestamp": "2026-12-31T10:01:17.650Z",
+  "timestamp": "2026-12-31T10:02:50.708Z",
   "data": {
     "currentCount": 373,
-    "timestamp": "2026-12-31T10:01:17.650Z",
+    "timestamp": "2026-12-31T10:02:50.708Z",
     "brand": {
       "brand_name": "Bandhan",
       "brand_tagline": "",
@@ -765,42 +765,6 @@
         "is_enabled": true
       },
       {
-        "id": 1798462575053021,
-        "name": "Teal-Blue Imperial Tailored Bandhgala Jodhpuri",
-        "category": "Jodhpuri",
-        "main_category": "",
-        "price": "17,999",
-        "discount_price": "",
-        "description": "Designed for a confident, tailored fit, this Teal-Blue Imperial Tailored Bandhgala Jodhpuri showcases graceful detailing in an elegant Teal Blue tone. Ideal for receptions, engagements, and heritage celebrations.",
-        "photos": [
-          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file128.webp"
-        ],
-        "options": [],
-        "is_category_cover": false,
-        "is_showcase": false,
-        "is_new_arrival": false,
-        "is_mix": false,
-        "is_enabled": true
-      },
-      {
-        "id": 1798462575053022,
-        "name": "Dark-Brown Grand Celebration Jodhpuri Ensemble",
-        "category": "Jodhpuri",
-        "main_category": "",
-        "price": "21,499",
-        "discount_price": "",
-        "description": "Command attention in this Dark-Brown Grand Celebration Jodhpuri Ensemble. Tailored in a striking Dark Brown shade with a crisp bandhgala collar, it brings timeless royal structure to weddings, formal dinners, and festive occasions.",
-        "photos": [
-          "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file129.webp"
-        ],
-        "options": [],
-        "is_category_cover": false,
-        "is_showcase": false,
-        "is_new_arrival": false,
-        "is_mix": false,
-        "is_enabled": true
-      },
-      {
         "id": 1798462575053023,
         "name": "Natural Refined Silk Tailored Jodhpuri",
         "category": "Jodhpuri",
@@ -1493,7 +1457,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-100117-configuration.json",
+  "filename": "2026-12-31-100250-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1502,7 +1466,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T10:01:18.991Z",
+    "publishedAt": "2026-12-31T10:02:53.055Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
