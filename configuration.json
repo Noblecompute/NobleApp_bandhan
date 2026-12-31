@@ -1,9 +1,9 @@
 {
   "currentCount": 373,
-  "timestamp": "2026-12-31T07:16:30.459Z",
+  "timestamp": "2026-12-31T09:57:18.906Z",
   "data": {
     "currentCount": 373,
-    "timestamp": "2026-12-31T07:16:30.459Z",
+    "timestamp": "2026-12-31T09:57:18.906Z",
     "brand": {
       "brand_name": "Bandhan",
       "brand_tagline": "",
@@ -31,6 +31,18 @@
         "categories": [
           "Indo-Western",
           "Jodhpuri"
+        ]
+      },
+      {
+        "id": 1798711011512001,
+        "name": "The Royal Wedding",
+        "type": "category",
+        "categories": [
+          "Indo-Western",
+          "Jodhpuri",
+          "Kurta",
+          "Nehru Jacket",
+          "Sherwani"
         ]
       }
     ],
@@ -1481,7 +1493,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-071630-configuration.json",
+  "filename": "2026-12-31-095718-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1490,7 +1502,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T07:16:32.713Z",
+    "publishedAt": "2026-12-31T09:57:20.695Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
