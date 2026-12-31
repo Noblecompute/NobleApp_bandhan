@@ -1,9 +1,9 @@
 {
-  "currentCount": 419,
-  "timestamp": "2026-12-31T15:04:47.992Z",
+  "currentCount": 421,
+  "timestamp": "2026-12-31T16:09:37.684Z",
   "data": {
-    "currentCount": 419,
-    "timestamp": "2026-12-31T15:04:47.992Z",
+    "currentCount": 421,
+    "timestamp": "2026-12-31T16:09:37.684Z",
     "brand": {
       "brand_name": "",
       "brand_tagline": "",
@@ -146,6 +146,18 @@
         "image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file363.webp",
         "desktop_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file363.webp",
         "mobile_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file364.webp",
+        "desktop_fit_mode": "contain",
+        "mobile_fit_mode": "contain",
+        "view_mode": "auto",
+        "category": "Home"
+      },
+      {
+        "id": 1798733354483001,
+        "title": "",
+        "link": "",
+        "image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file420.webp",
+        "desktop_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file420.webp",
+        "mobile_image": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/file421.webp",
         "desktop_fit_mode": "contain",
         "mobile_fit_mode": "contain",
         "view_mode": "auto",
@@ -1672,7 +1684,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-150447-configuration.json",
+  "filename": "2026-12-31-160937-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1681,7 +1693,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T15:04:51.007Z",
+    "publishedAt": "2026-12-31T16:09:40.605Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
