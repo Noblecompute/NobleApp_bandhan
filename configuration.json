@@ -1,9 +1,9 @@
 {
   "currentCount": 421,
-  "timestamp": "2027-01-01T05:47:23.395Z",
+  "timestamp": "2027-01-01T05:48:46.510Z",
   "data": {
     "currentCount": 421,
-    "timestamp": "2027-01-01T05:47:23.395Z",
+    "timestamp": "2027-01-01T05:48:46.510Z",
     "brand": {
       "brand_name": "",
       "brand_tagline": "",
@@ -20,6 +20,19 @@
           "Mehendi",
           "Sangeet",
           "Reception"
+        ]
+      },
+      {
+        "id": 1798782405989001,
+        "name": "Categories",
+        "type": "category",
+        "direct_product": false,
+        "categories": [
+          "Sherwani",
+          "Indo-Western",
+          "Jodhpuri",
+          "Kurta",
+          "Nehru Jacket"
         ]
       },
       {
@@ -46,19 +59,6 @@
         "categories": [
           "Indo-Western",
           "Jodhpuri"
-        ]
-      },
-      {
-        "id": 1798782405989001,
-        "name": "Categories",
-        "type": "category",
-        "direct_product": false,
-        "categories": [
-          "Sherwani",
-          "Indo-Western",
-          "Jodhpuri",
-          "Kurta",
-          "Nehru Jacket"
         ]
       }
     ],
@@ -1685,7 +1685,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2027-01-01-054723-configuration.json",
+  "filename": "2027-01-01-054846-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1694,7 +1694,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2027-01-01T05:47:25.190Z",
+    "publishedAt": "2027-01-01T05:48:47.842Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
