@@ -5,4 +5,4 @@ Public website configuration and media assets for **Bandhan**.
 ### Live Configuration
 - **Raw JSON:** [configuration.json](https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/configuration.json)
 - **Media CDN Folder:** [`media/`](./media/)
-- **Last Published:** Fri, 01 Jan 2027 05:48:47 GMT
+- **Last Published:** Fri, 01 Jan 2027 06:00:13 GMT

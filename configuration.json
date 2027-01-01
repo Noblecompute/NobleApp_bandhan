@@ -1,9 +1,9 @@
 {
   "currentCount": 421,
-  "timestamp": "2027-01-01T05:48:46.510Z",
+  "timestamp": "2027-01-01T06:00:11.701Z",
   "data": {
     "currentCount": 421,
-    "timestamp": "2027-01-01T05:48:46.510Z",
+    "timestamp": "2027-01-01T06:00:11.701Z",
     "brand": {
       "brand_name": "",
       "brand_tagline": "",
@@ -17,8 +17,8 @@
         "direct_product": false,
         "categories": [
           "Haldi",
-          "Mehendi",
           "Sangeet",
+          "Mehendi",
           "Reception"
         ]
       },
@@ -271,7 +271,11 @@
         "id": 1798437966846001,
         "name": "Champagne Elegance Sherwani",
         "category": "Home",
+        "categories": [
+          "Home"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "1222",
         "discount_price": "",
         "description": "Drape yourself in pure elegance with this Champagne sherwani. This ensemble includes a Pant as well to create a seamless look. Crafted from high-quality silk, it's perfect for festivities and grand celebrations. Timeless and sophisticated, this outfit is a must-have for the modern gentleman.",
@@ -294,7 +298,11 @@
         "id": 1798438176467002,
         "name": "wow Elegance Sherwani",
         "category": "Home",
+        "categories": [
+          "Home"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "12223",
         "discount_price": "",
         "description": "Drape yourself in pure elegance with this Champagne sherwani. This ensemble includes a Pant as well to create a seamless look. Crafted from high-quality silk, it's perfect for festivities and grand celebrations. Timeless and sophisticated, this outfit is a must-have for the modern gentleman.",
@@ -319,7 +327,13 @@
         "id": 1798633032752003,
         "name": "wow Elegance Sherwani",
         "category": "Home",
+        "categories": [
+          "Home"
+        ],
         "main_category": "Tranding",
+        "main_categories": [
+          "Tranding"
+        ],
         "price": "12223",
         "discount_price": "",
         "description": "Drape yourself in pure elegance with this Champagne sherwani. This ensemble includes a Pant as well to create a seamless look. Crafted from high-quality silk, it's perfect for festivities and grand celebrations. Timeless and sophisticated, this outfit is a must-have for the modern gentleman.",
@@ -344,7 +358,11 @@
         "id": 1798462575053001,
         "name": "Wine Classic Mandarin Asymmetric Indo-Western",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "24,999",
         "discount_price": "",
         "description": "Stand out effortlessly in this Wine Classic Mandarin Asymmetric Indo-Western. Finished in a rich Wine tone, it blends structured tailoring with contemporary festive flair for receptions, sangeets, and evening celebrations.",
@@ -366,7 +384,11 @@
         "id": 1798462575053002,
         "name": "Teal-Green Regal Textured Indo-Western Ensemble",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "15,999",
         "discount_price": "",
         "description": "Elevate your occasion wardrobe with this Teal-Green Regal Textured Indo-Western Ensemble. The refined Teal Green palette and sharp asymmetric silhouette deliver comfort, polish, and modern elegance all night long.",
@@ -388,7 +410,11 @@
         "id": 1798462575053003,
         "name": "Walnut Signature Festive Indo-Western",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "18,499",
         "discount_price": "",
         "description": "Crafted for memorable gatherings, this Walnut Signature Festive Indo-Western pairs classic craftsmanship with a clean modern fit. Its understated Walnut hue makes styling easy for cocktail nights and wedding festivities.",
@@ -411,7 +437,13 @@
         "id": 1798633043839004,
         "name": "Walnut Signature Festive Indo-Western",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "Tranding",
+        "main_categories": [
+          "Tranding"
+        ],
         "price": "18,499",
         "discount_price": "",
         "description": "Crafted for memorable gatherings, this Walnut Signature Festive Indo-Western pairs classic craftsmanship with a clean modern fit. Its understated Walnut hue makes styling easy for cocktail nights and wedding festivities.",
@@ -434,7 +466,11 @@
         "id": 1798462575053004,
         "name": "Walnut Artisan Woven Indo-Western Set",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "16,499",
         "discount_price": "",
         "description": "Stand out effortlessly in this Walnut Artisan Woven Indo-Western Set. Finished in a rich Walnut tone, it blends structured tailoring with contemporary festive flair for receptions, sangeets, and evening celebrations.",
@@ -456,7 +492,11 @@
         "id": 1798462575053005,
         "name": "Teal-Green Imperial Tailored Asymmetric Indo-Western",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "21,999",
         "discount_price": "",
         "description": "Elevate your occasion wardrobe with this Teal-Green Imperial Tailored Asymmetric Indo-Western. The refined Teal Green palette and sharp asymmetric silhouette deliver comfort, polish, and modern elegance all night long.",
@@ -478,7 +518,11 @@
         "id": 1798462575053006,
         "name": "Dark-Blue Grand Celebration Indo-Western Ensemble",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "20,999",
         "discount_price": "",
         "description": "Crafted for memorable gatherings, this Dark-Blue Grand Celebration Indo-Western Ensemble pairs classic craftsmanship with a clean modern fit. Its understated Dark Blue hue makes styling easy for cocktail nights and wedding festivities.",
@@ -500,7 +544,13 @@
         "id": 1798633050030005,
         "name": "Dark-Blue Grand Celebration Indo-Western Ensemble",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "Tranding",
+        "main_categories": [
+          "Tranding"
+        ],
         "price": "20,999",
         "discount_price": "",
         "description": "Crafted for memorable gatherings, this Dark-Blue Grand Celebration Indo-Western Ensemble pairs classic craftsmanship with a clean modern fit. Its understated Dark Blue hue makes styling easy for cocktail nights and wedding festivities.",
@@ -522,7 +572,11 @@
         "id": 1798462575053007,
         "name": "Black Refined Silk Festive Indo-Western",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "23,999",
         "discount_price": "",
         "description": "Stand out effortlessly in this Black Refined Silk Festive Indo-Western. Finished in a rich Black tone, it blends structured tailoring with contemporary festive flair for receptions, sangeets, and evening celebrations.",
@@ -544,7 +598,11 @@
         "id": 1798462575053008,
         "name": "Teal-Blue Timeless Embroidered Indo-Western Set",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "20,999",
         "discount_price": "",
         "description": "Elevate your occasion wardrobe with this Teal-Blue Timeless Embroidered Indo-Western Set. The refined Teal Blue palette and sharp asymmetric silhouette deliver comfort, polish, and modern elegance all night long.",
@@ -567,7 +625,11 @@
         "id": 1798462575053009,
         "name": "Cream Elegant Ceremonial Asymmetric Indo-Western",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "17,499",
         "discount_price": "",
         "description": "Crafted for memorable gatherings, this Cream Elegant Ceremonial Asymmetric Indo-Western pairs classic craftsmanship with a clean modern fit. Its understated Cream hue makes styling easy for cocktail nights and wedding festivities.",
@@ -590,7 +652,11 @@
         "id": 1798462575053010,
         "name": "Cream Opulent Zari Indo-Western Ensemble",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "24,499",
         "discount_price": "",
         "description": "Stand out effortlessly in this Cream Opulent Zari Indo-Western Ensemble. Finished in a rich Cream tone, it blends structured tailoring with contemporary festive flair for receptions, sangeets, and evening celebrations.",
@@ -612,7 +678,11 @@
         "id": 1798462575053011,
         "name": "Cream Warm-White Modern Maharaja Festive Indo-Western",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "21,499",
         "discount_price": "",
         "description": "Elevate your occasion wardrobe with this Cream Warm-White Modern Maharaja Festive Indo-Western. The refined Cream Warm White palette and sharp asymmetric silhouette deliver comfort, polish, and modern elegance all night long.",
@@ -634,7 +704,11 @@
         "id": 1798462575053012,
         "name": "Light-Green Velvet Grace Indo-Western Set",
         "category": "Indo-Western",
+        "categories": [
+          "Indo-Western"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "20,499",
         "discount_price": "",
         "description": "Crafted for memorable gatherings, this Light-Green Velvet Grace Indo-Western Set pairs classic craftsmanship with a clean modern fit. Its understated Light Green hue makes styling easy for cocktail nights and wedding festivities.",
@@ -657,7 +731,11 @@
         "id": 1798462575053013,
         "name": "Dark-Blue Noble Occasion Bandhgala Jodhpuri",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "13,999",
         "discount_price": "",
         "description": "Command attention in this Dark-Blue Noble Occasion Bandhgala Jodhpuri. Tailored in a striking Dark Blue shade with a crisp bandhgala collar, it brings timeless royal structure to weddings, formal dinners, and festive occasions.",
@@ -679,7 +757,11 @@
         "id": 1798462575053014,
         "name": "Black Sovereign Drape Jodhpuri Ensemble",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "19,499",
         "discount_price": "",
         "description": "Inspired by classic royal menswear, this Black Sovereign Drape Jodhpuri Ensemble combines sharp shoulder lines with a sophisticated Black finish. Wear it solo for understated poise or pair with a pocket square for evening grandeur.",
@@ -702,7 +784,11 @@
         "id": 1798462575053015,
         "name": "Pista-Green Luxe Festive Tailored Jodhpuri",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "19,999",
         "discount_price": "",
         "description": "Designed for a confident, tailored fit, this Pista-Green Luxe Festive Tailored Jodhpuri showcases graceful detailing in an elegant Pista Green tone. Ideal for receptions, engagements, and heritage celebrations.",
@@ -725,7 +811,11 @@
         "id": 1798462575053016,
         "name": "Purple Royal Heritage Jodhpuri Suit",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "14,999",
         "discount_price": "",
         "description": "Command attention in this Purple Royal Heritage Jodhpuri Suit. Tailored in a striking Purple shade with a crisp bandhgala collar, it brings timeless royal structure to weddings, formal dinners, and festive occasions.",
@@ -748,7 +838,11 @@
         "id": 1798462575053017,
         "name": "Dark-Green Classic Mandarin Bandhgala Jodhpuri",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "19,499",
         "discount_price": "",
         "description": "Inspired by classic royal menswear, this Dark-Green Classic Mandarin Bandhgala Jodhpuri combines sharp shoulder lines with a sophisticated Dark Green finish. Wear it solo for understated poise or pair with a pocket square for evening grandeur.",
@@ -771,7 +865,11 @@
         "id": 1798462575053018,
         "name": "Dark-Blue Regal Textured Jodhpuri Ensemble",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "17,499",
         "discount_price": "",
         "description": "Designed for a confident, tailored fit, this Dark-Blue Regal Textured Jodhpuri Ensemble showcases graceful detailing in an elegant Dark Blue tone. Ideal for receptions, engagements, and heritage celebrations.",
@@ -794,7 +892,11 @@
         "id": 1798462575053019,
         "name": "Black Signature Festive Tailored Jodhpuri",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "22,499",
         "discount_price": "",
         "description": "Command attention in this Black Signature Festive Tailored Jodhpuri. Tailored in a striking Black shade with a crisp bandhgala collar, it brings timeless royal structure to weddings, formal dinners, and festive occasions.",
@@ -817,7 +919,11 @@
         "id": 1798462575053020,
         "name": "Purple Artisan Woven Jodhpuri Suit",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "16,499",
         "discount_price": "",
         "description": "Inspired by classic royal menswear, this Purple Artisan Woven Jodhpuri Suit combines sharp shoulder lines with a sophisticated Purple finish. Wear it solo for understated poise or pair with a pocket square for evening grandeur.",
@@ -841,7 +947,11 @@
         "id": 1798462575053023,
         "name": "Natural Refined Silk Tailored Jodhpuri",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "15,999",
         "discount_price": "",
         "description": "Inspired by classic royal menswear, this Natural Refined Silk Tailored Jodhpuri combines sharp shoulder lines with a sophisticated Natural finish. Wear it solo for understated poise or pair with a pocket square for evening grandeur.",
@@ -864,7 +974,11 @@
         "id": 1798462575053024,
         "name": "Beige Timeless Embroidered Jodhpuri Suit",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "15,999",
         "discount_price": "",
         "description": "Designed for a confident, tailored fit, this Beige Timeless Embroidered Jodhpuri Suit showcases graceful detailing in an elegant Beige tone. Ideal for receptions, engagements, and heritage celebrations.",
@@ -886,7 +1000,11 @@
         "id": 1798462575053025,
         "name": "Teal-Green Elegant Ceremonial Bandhgala Jodhpuri",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "22,499",
         "discount_price": "",
         "description": "Command attention in this Teal-Green Elegant Ceremonial Bandhgala Jodhpuri. Tailored in a striking Teal Green shade with a crisp bandhgala collar, it brings timeless royal structure to weddings, formal dinners, and festive occasions.",
@@ -908,7 +1026,11 @@
         "id": 1798462575053026,
         "name": "Cream Opulent Zari Jodhpuri Ensemble",
         "category": "Jodhpuri",
+        "categories": [
+          "Jodhpuri"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "21,499",
         "discount_price": "",
         "description": "Inspired by classic royal menswear, this Cream Opulent Zari Jodhpuri Ensemble combines sharp shoulder lines with a sophisticated Cream finish. Wear it solo for understated poise or pair with a pocket square for evening grandeur.",
@@ -931,7 +1053,11 @@
         "id": 1798462575053027,
         "name": "Wine Modern Maharaja Ceremonial Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "11,999",
         "discount_price": "",
         "description": "Bring subtle heritage charm to any outfit with this Wine Modern Maharaja Ceremonial Nehru Jacket. The balanced cut and rich Wine shade make it an essential layering piece across festive and semi-formal occasions.",
@@ -961,7 +1087,11 @@
         "id": 1798462575053028,
         "name": "Rani Velvet Grace Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "12,499",
         "discount_price": "",
         "description": "Layer with distinction in this Rani Velvet Grace Nehru Jacket. Featuring a neat mandarin collar and refined Rani finish, it pairs effortlessly over crisp kurtas or tailored shirts for festive and daytime events.",
@@ -991,7 +1121,11 @@
         "id": 1798462575053029,
         "name": "Red Noble Occasion Bandi Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "15,499",
         "discount_price": "",
         "description": "Refresh your ethnic look with this Red Noble Occasion Bandi Jacket. Crafted for structured comfort in a versatile Red palette, it adds instant polish to weddings, pujas, and family celebrations.",
@@ -1022,7 +1156,11 @@
         "id": 1798462575053030,
         "name": "Mustard Sovereign Drape Mandarin Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "14,999",
         "discount_price": "",
         "description": "Bring subtle heritage charm to any outfit with this Mustard Sovereign Drape Mandarin Nehru Jacket. The balanced cut and rich Mustard shade make it an essential layering piece across festive and semi-formal occasions.",
@@ -1048,7 +1186,11 @@
         "id": 1798462575053031,
         "name": "Beige Luxe Festive Ceremonial Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "13,499",
         "discount_price": "",
         "description": "Layer with distinction in this Beige Luxe Festive Ceremonial Nehru Jacket. Featuring a neat mandarin collar and refined Beige finish, it pairs effortlessly over crisp kurtas or tailored shirts for festive and daytime events.",
@@ -1071,7 +1213,11 @@
         "id": 1798462575053032,
         "name": "Dark-Blue Royal Heritage Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "13,499",
         "discount_price": "",
         "description": "Refresh your ethnic look with this Dark-Blue Royal Heritage Nehru Jacket. Crafted for structured comfort in a versatile Dark Blue palette, it adds instant polish to weddings, pujas, and family celebrations.",
@@ -1094,7 +1240,11 @@
         "id": 1798462575053033,
         "name": "Natural Classic Mandarin Bandi Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "14,499",
         "discount_price": "",
         "description": "Bring subtle heritage charm to any outfit with this Natural Classic Mandarin Bandi Jacket. The balanced cut and rich Natural shade make it an essential layering piece across festive and semi-formal occasions.",
@@ -1124,7 +1274,11 @@
         "id": 1798462575053034,
         "name": "Fawn Regal Textured Mandarin Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "12,999",
         "discount_price": "",
         "description": "Layer with distinction in this Fawn Regal Textured Mandarin Nehru Jacket. Featuring a neat mandarin collar and refined Fawn finish, it pairs effortlessly over crisp kurtas or tailored shirts for festive and daytime events.",
@@ -1154,7 +1308,11 @@
         "id": 1798462575053035,
         "name": "Black Signature Festive Ceremonial Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "11,999",
         "discount_price": "",
         "description": "Refresh your ethnic look with this Black Signature Festive Ceremonial Nehru Jacket. Crafted for structured comfort in a versatile Black palette, it adds instant polish to weddings, pujas, and family celebrations.",
@@ -1185,7 +1343,11 @@
         "id": 1798462575053036,
         "name": "Wine Artisan Woven Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "14,499",
         "discount_price": "",
         "description": "Bring subtle heritage charm to any outfit with this Wine Artisan Woven Nehru Jacket. The balanced cut and rich Wine shade make it an essential layering piece across festive and semi-formal occasions.",
@@ -1215,7 +1377,11 @@
         "id": 1798462575053037,
         "name": "Teal-Blue Imperial Tailored Bandi Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "15,999",
         "discount_price": "",
         "description": "Layer with distinction in this Teal-Blue Imperial Tailored Bandi Jacket. Featuring a neat mandarin collar and refined Teal Blue finish, it pairs effortlessly over crisp kurtas or tailored shirts for festive and daytime events.",
@@ -1245,7 +1411,11 @@
         "id": 1798462575053038,
         "name": "Warm-White Grand Celebration Mandarin Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "11,499",
         "discount_price": "",
         "description": "Refresh your ethnic look with this Warm-White Grand Celebration Mandarin Nehru Jacket. Crafted for structured comfort in a versatile Warm White palette, it adds instant polish to weddings, pujas, and family celebrations.",
@@ -1271,7 +1441,11 @@
         "id": 1798462575053039,
         "name": "Dark-Brown Refined Silk Ceremonial Nehru Jacket",
         "category": "Nehru Jacket",
+        "categories": [
+          "Nehru Jacket"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "10,499",
         "discount_price": "",
         "description": "Bring subtle heritage charm to any outfit with this Dark-Brown Refined Silk Ceremonial Nehru Jacket. The balanced cut and rich Dark Brown shade make it an essential layering piece across festive and semi-formal occasions.",
@@ -1296,7 +1470,11 @@
         "id": 1798462575053040,
         "name": "Dark-Blue Timeless Embroidered Wedding Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "28,499",
         "discount_price": "",
         "description": "Make a grand entrance in this Dark-Blue Timeless Embroidered Wedding Sherwani. Finished in a luminous Dark Blue hue with intricate festive artistry, it delivers regal presence and comfortable drape for weddings and ceremonial moments.",
@@ -1319,7 +1497,11 @@
         "id": 1798462575053041,
         "name": "Black Elegant Ceremonial Silk Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "27,499",
         "discount_price": "",
         "description": "Celebrate timeless tradition with this Black Elegant Ceremonial Silk Sherwani. Tailored with a structured collar and graceful fall in an opulent Black tone, it is built to shine from baraat processions to grand receptions.",
@@ -1337,7 +1519,11 @@
         "id": 1798462575053042,
         "name": "Maroon Opulent Zari Embroidered Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "21,499",
         "discount_price": "",
         "description": "Crafted to leave a lasting impression, this Maroon Opulent Zari Embroidered Sherwani balances rich surface detailing with classic royal tailoring. Its refined Maroon palette exudes sophistication for special occasions.",
@@ -1361,7 +1547,11 @@
         "id": 1798462575053043,
         "name": "Teal-Green Modern Maharaja Royal Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "22,999",
         "discount_price": "",
         "description": "Make a grand entrance in this Teal-Green Modern Maharaja Royal Sherwani. Finished in a luminous Teal Green hue with intricate festive artistry, it delivers regal presence and comfortable drape for weddings and ceremonial moments.",
@@ -1389,7 +1579,11 @@
         "id": 1798462575053044,
         "name": "Warm-White Velvet Grace Wedding Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "28,499",
         "discount_price": "",
         "description": "Celebrate timeless tradition with this Warm-White Velvet Grace Wedding Sherwani. Tailored with a structured collar and graceful fall in an opulent Warm White tone, it is built to shine from baraat processions to grand receptions.",
@@ -1411,7 +1605,11 @@
         "id": 1798462575053045,
         "name": "Champagne Noble Occasion Silk Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "24,499",
         "discount_price": "",
         "description": "Crafted to leave a lasting impression, this Champagne Noble Occasion Silk Sherwani balances rich surface detailing with classic royal tailoring. Its refined Champagne palette exudes sophistication for special occasions.",
@@ -1435,7 +1633,11 @@
         "id": 1798462575053046,
         "name": "Beige Sovereign Drape Embroidered Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "19,999",
         "discount_price": "",
         "description": "Make a grand entrance in this Beige Sovereign Drape Embroidered Sherwani. Finished in a luminous Beige hue with intricate festive artistry, it delivers regal presence and comfortable drape for weddings and ceremonial moments.",
@@ -1459,7 +1661,11 @@
         "id": 1798462575053047,
         "name": "Beige Luxe Festive Royal Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "29,499",
         "discount_price": "",
         "description": "Celebrate timeless tradition with this Beige Luxe Festive Royal Sherwani. Tailored with a structured collar and graceful fall in an opulent Beige tone, it is built to shine from baraat processions to grand receptions.",
@@ -1482,7 +1688,11 @@
         "id": 1798462575053048,
         "name": "Lilac Royal Heritage Wedding Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "27,499",
         "discount_price": "",
         "description": "Crafted to leave a lasting impression, this Lilac Royal Heritage Wedding Sherwani balances rich surface detailing with classic royal tailoring. Its refined Lilac palette exudes sophistication for special occasions.",
@@ -1505,7 +1715,11 @@
         "id": 1798462575053049,
         "name": "Beige Classic Mandarin Silk Sherwani",
         "category": "Sherwani",
+        "categories": [
+          "Sherwani"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "23,999",
         "discount_price": "",
         "description": "Make a grand entrance in this Beige Classic Mandarin Silk Sherwani. Finished in a luminous Beige hue with intricate festive artistry, it delivers regal presence and comfortable drape for weddings and ceremonial moments.",
@@ -1529,7 +1743,11 @@
         "id": 1798711461083002,
         "name": "Maroon Elegance Kurta Pajama",
         "category": "Kurta",
+        "categories": [
+          "Kurta"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "4,499",
         "discount_price": "",
         "description": "Exude traditional charm with this Maroon Elegance Kurta Pajama. The ensemble, made of comfortable and rich viscose, is a perfect blend of trend and tradition. Whether it's a festive gathering or a wedding celebration, your style game will be on point.",
@@ -1551,7 +1769,11 @@
         "id": 1798714630234003,
         "name": "White Elegance Kurta Churidar",
         "category": "Kurta",
+        "categories": [
+          "Kurta"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "5,499",
         "discount_price": "",
         "description": "Presenting the 'White Elegance Kurta Churidar,' a symbol of sophistication, crafted from superior quality rayon, guaranteeing both comfort and durability. This ensemble comprises a kurta and churidar that effortlessly blend traditional aesthetics with contemporary style. Perfect for festive and special occasions, it adds an unparalleled charm to your traditional attire.",
@@ -1573,7 +1795,11 @@
         "id": 1798714966086004,
         "name": "Serene Pink Kurta Pajama",
         "category": "Kurta",
+        "categories": [
+          "Kurta"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "2,624",
         "discount_price": "",
         "description": "Elevate festive celebrations with this serene pink kurta pajama, a perfect blend of traditional charm and modern elegance. Crafted in fine viscose, it promises comfort for long festivities.",
@@ -1596,7 +1822,11 @@
         "id": 1798715196509005,
         "name": "Dark Blue Enchanting Kurta Pajama",
         "category": "Kurta",
+        "categories": [
+          "Kurta"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "9,499",
         "discount_price": "",
         "description": "Experience the captivating allure of this dark blue kurta pajama. Crafted from superior quality viscose fabric, it's designed for those seeking elegance and comfort in their traditional wear. Whether you're attending a wedding or a cultural event, this kurta pajama gives you a distinctive and appealing look.",
@@ -1618,7 +1848,11 @@
         "id": 1798715308189006,
         "name": "Aqua Green Blended Viscose Kurta Pajama with Basic Design",
         "category": "Kurta",
+        "categories": [
+          "Kurta"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "2,624",
         "discount_price": "",
         "description": "The aqua green kurta pajama features a subtle all-over paisley print, creating a visually appealing silhouette suitable for various occasions. Made from blended viscose, this men's kurta is designed for comfort and style, making it an ideal choice for festive wear or traditional celebrations. The high collar and buttoned placket add a refined touch to the overall look, while the lightweight fabric drapes elegantly, ensuring ease of movement. Pair it with the included pajama for a complete outfit that exudes charm and reflects modern Indian ethnic fashion. This versatile kurta pajama is perfect for weddings, family gatherings, or any festive event, allowing you to showcase your cultural heritage with pride.",
@@ -1640,7 +1874,11 @@
         "id": 1798715628905007,
         "name": "Mystical Black Kurta Churidar Set",
         "category": "Kurta",
+        "categories": [
+          "Kurta"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "4,999",
         "discount_price": "",
         "description": "Experience the enigmatic blend of style and sophistication with this Mystical Black Kurta Churidar Set. Tailored to perfection in rich Rayon fabric, its sleek silhouette and elegant design make it perfect for every festive event. The attire includes Kurta and Churidar, enhancing your style quotient in an instant. Wear this to captivate everyone around you!",
@@ -1662,7 +1900,11 @@
         "id": 1798715770797008,
         "name": "Splendid Green Kurta Pajama",
         "category": "Home",
+        "categories": [
+          "Home"
+        ],
         "main_category": "",
+        "main_categories": [],
         "price": "4,999",
         "discount_price": "",
         "description": "Immerse in the richness of our stunning Splendid Green Kurta Pajama set. Crafted from soft and comfortable blended cotton, this elegant attire in light mid green color will make you the star of every gathering. Perfect for a range of occasions, from a festive celebration to a wedding party. So why wait? Amplify your style quotient with this classy attire.",
@@ -1685,7 +1927,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2027-01-01-054846-configuration.json",
+  "filename": "2027-01-01-060011-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1694,7 +1936,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2027-01-01T05:48:47.842Z",
+    "publishedAt": "2027-01-01T06:00:13.502Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
