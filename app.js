@@ -1215,25 +1215,6 @@
         el('a', { class: `nav-link${!activeHash || activeHash === '#' ? ' is-active' : ''}`, href: '#', text: 'Home', onclick: () => toggleDrawer(false) }),
         ...navEntries.map((e) => createNavLink(e, true)),
       ]),
-      state.categories.length
-        ? el('div', { class: 'drawer-sub-section' }, [
-            el('div', { class: 'drawer-sub-heading', text: 'Categories' }),
-            el(
-              'nav',
-              { class: 'drawer-nav', 'aria-label': 'Mobile categories' },
-              state.categories.map((cat) => {
-                const label = getCategoryName(cat);
-                const slug = slugify(label);
-                return el('a', {
-                  class: `nav-link${state.activeCategorySlug === slug ? ' is-active' : ''}`,
-                  href: `#/category/${slug}`,
-                  text: label,
-                  onclick: () => toggleDrawer(false),
-                });
-              })
-            ),
-          ])
-        : null,
     ];
 
     dom.drawer.appendChild(el('div', { class: 'drawer-panel' }, drawerChildren));
@@ -2275,7 +2256,8 @@
   function renderHomeSections() {
     const data = state.data || {};
     renderHero(data.hero);
-    renderHomeCategoriesStrip();
+    dom.categoriesSection.hidden = true;
+    dom.categoriesSection.innerHTML = '';
     renderHomeMainCategoryRows();
     renderStorySection(data.story);
     renderOptionalProductRow(dom.newArrivalSection, 'NewArrival', mergeSectionItems(data.NewArrival, 'is_new_arrival'));
@@ -2316,16 +2298,6 @@
         })()
       : null;
 
-    const catsCol = state.categories.length
-      ? el('div', {}, [
-          el('h3', { class: 'footer-heading', text: 'Categories' }),
-          el('ul', { class: 'footer-list' }, state.categories.map((c) => {
-            const label = getCategoryName(c);
-            return el('li', {}, [el('a', { href: `#/category/${slugify(label)}`, text: label })]);
-          })),
-        ])
-      : null;
-
     const mcCol = state.mainCategories.length
       ? el('div', {}, [
           el('h3', { class: 'footer-heading', text: 'Collections' }),
@@ -2360,7 +2332,6 @@
         el('div', { class: 'footer-brand-row' }, [logoNode, company ? el('span', { class: 'footer-brand-name', text: company }) : null]),
         tagline ? el('p', { class: 'footer-tagline', text: tagline }) : null,
       ]),
-      catsCol,
       mcCol,
       renderLinkCol('Company', companyLinks),
       renderLinkCol('Policies', policyLinks),
