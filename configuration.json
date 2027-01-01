@@ -1,9 +1,9 @@
 {
   "currentCount": 421,
-  "timestamp": "2026-12-31T17:53:24.120Z",
+  "timestamp": "2027-01-01T05:47:23.395Z",
   "data": {
     "currentCount": 421,
-    "timestamp": "2026-12-31T17:53:24.120Z",
+    "timestamp": "2027-01-01T05:47:23.395Z",
     "brand": {
       "brand_name": "",
       "brand_tagline": "",
@@ -46,6 +46,19 @@
         "categories": [
           "Indo-Western",
           "Jodhpuri"
+        ]
+      },
+      {
+        "id": 1798782405989001,
+        "name": "Categories",
+        "type": "category",
+        "direct_product": false,
+        "categories": [
+          "Sherwani",
+          "Indo-Western",
+          "Jodhpuri",
+          "Kurta",
+          "Nehru Jacket"
         ]
       }
     ],
@@ -1672,7 +1685,7 @@
     "NewArrival": [],
     "Mix": []
   },
-  "filename": "2026-12-31-175324-configuration.json",
+  "filename": "2027-01-01-054723-configuration.json",
   "userEmail": "nitikesh@tambnick25.onmicrosoft.com",
   "userName": "nitikesh",
   "organizationName": "Bandhan",
@@ -1681,7 +1694,7 @@
   "github": {
     "repository": "https://github.com/Noblecompute/NobleApp_bandhan",
     "branch": "main",
-    "publishedAt": "2026-12-31T17:53:25.469Z",
+    "publishedAt": "2027-01-01T05:47:25.190Z",
     "mediaBaseUrl": "https://raw.githubusercontent.com/Noblecompute/NobleApp_bandhan/main/media/"
   }
 }
